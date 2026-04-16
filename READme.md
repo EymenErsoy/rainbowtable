@@ -1,0 +1,1 @@
+kodda ilk olarak arogin2 ile bşaladım yakın zamanda diğer kriptografik algoritmalarında rainbow tablelarını oluşuturp eklerim inşşallah .diğer
